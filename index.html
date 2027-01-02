@@ -5,95 +5,98 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sivani U | Backend engineer and researcher</title>
 <meta name="description" content="Sivani U builds backend systems and studies how AI-written code behaves inside them.">
-<meta name="theme-color" content="#240a4f">
+<meta name="theme-color" content="#050409">
 <link rel="canonical" href="https://sivaniulax.github.io/">
 <meta property="og:title" content="Sivani U"><meta property="og:type" content="website"><meta property="og:url" content="https://sivaniulax.github.io/">
 <meta property="og:description" content="Sivani U builds backend systems and studies how AI-written code behaves inside them.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23240a4f'/%3E%3Ctext x='16' y='24' font-family='Didot,Bodoni MT,Georgia,serif' font-size='24' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23120b34'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600&family=Bodoni+Moda:opsz,wght@6..96,400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&family=Geist+Mono&display=swap">
 <style>
-/* Deep violet, white and black. Violet opens and closes the page, white is for reading, black holds the experience section. */
-:root{color-scheme:light;--violet:#240a4f;--accent:#5a22d0;--lilac:#c4b0ff;--black:#000;--white:#fff;--soft:#544d61;--line:#d9d4e3;
---serif:"Bodoni Moda","Didot","Bodoni MT",Georgia,serif;--sans:"Albert Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--white);color:var(--black);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+/* A dark page lit by one band of light. The band is 13 strands: one for each query in the first quiz question. */
+:root{color-scheme:dark;--bg:#050409;--panel:#0d0a17;--ink:#fff;--soft:#aaa4bd;--line:#282238;--lav:#c5baff;--glow:#7059ff;--good:#6fe0ab;
+--sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"Geist Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
-h1,h2,h3{font-family:var(--serif);font-weight:400;font-variation-settings:"opsz" 22;letter-spacing:-.015em;text-wrap:balance}
-h1{font-size:clamp(38px,6vw,80px);line-height:1.05;letter-spacing:-.03em;font-variation-settings:"opsz" 30}
-h2{font-size:clamp(34px,4.4vw,56px);line-height:1.06}
-h3{font-size:clamp(25px,2.4vw,30px);line-height:1.18;font-variation-settings:"opsz" 14}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(37px,5.5vw,74px);line-height:1.03;letter-spacing:-.045em}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.06}h3{font-size:clamp(21px,1.9vw,24px);line-height:1.25;letter-spacing:-.02em}
 h4{font-size:17px;font-weight:600}
-p{max-width:62ch}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid currentColor;outline-offset:4px}
-.in{max-width:1240px;margin:auto;padding-inline:clamp(20px,4vw,48px)}
-.sec{padding-block:clamp(72px,9vw,136px)}
+p{max-width:62ch}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:#7a6fa6}a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--lav);outline-offset:4px}
+.in{max-width:1200px;margin:auto;padding-inline:clamp(20px,4vw,48px)}
+.sec{padding-block:clamp(64px,8vw,120px)}
 .split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px clamp(32px,5vw,72px)}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,5vw,72px)}.two p{margin-top:12px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,3.4vw,48px)}
-.links{display:flex;flex-wrap:wrap;gap:0 26px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,5vw,72px)}.two p{margin-top:10px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,3.2vw,44px)}
+.links{display:flex;flex-wrap:wrap;gap:0 24px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 .soft{color:var(--soft)}
-.violet{background:var(--violet);color:var(--white)}.black{background:var(--black);color:var(--white)}
-.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border:1px solid var(--white);border-radius:0;font:600 16px/1.2 var(--sans);text-decoration:none;cursor:pointer;background:var(--white);color:var(--black)}
-.btn:hover{background:var(--lilac);border-color:var(--lilac)}.btn.line{background:none;color:var(--white);border-color:#8d78bd}.btn.line:hover{border-color:var(--white)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:1px solid #fff;border-radius:99px;font:500 16px/1.2 var(--sans);text-decoration:none;cursor:pointer;background:#fff;color:#0a0714}
+.btn:hover{background:var(--lav);border-color:var(--lav)}.btn.line{background:#14101f;color:#fff;border-color:#3b3352}.btn.line:hover{border-color:var(--lav)}
 
-.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:18px}.bar b{font:400 25px/1.2 var(--serif);font-variation-settings:"opsz" 13}.bar .links a{font-weight:400}
-.bar a{text-decoration:none}.bar a:hover{text-decoration:underline}
-.hero{padding-block:clamp(36px,5vw,72px) clamp(64px,7vw,104px)}
-.open{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px clamp(32px,5vw,72px);margin-top:clamp(36px,4.6vw,64px)}
-.say p{color:#ddd3f3;font-size:18px}
+.top{background:radial-gradient(70% 560px at 50% 430px,#2a1a78 0,#150d3c 42%,transparent 100%)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:16px}.bar b{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.bar .links a{font-weight:400;text-decoration:none;color:#d9d4ea}.bar .links a:hover{color:#fff}
+.hero{padding-block:clamp(40px,5.6vw,80px) clamp(40px,5vw,72px);text-align:center}
+.hero h1{max-width:960px;margin-inline:auto}
+.say p{margin:24px auto 0;max-width:640px;color:var(--lav);font-size:18px}.say .act{justify-content:center}.say,#contact .in{position:relative;z-index:1}
+.arc{display:block;position:relative;left:50%;width:100vw;transform:translateX(-50%);height:clamp(150px,19vw,290px);margin-top:clamp(6px,1.6vw,24px);pointer-events:none;overflow:visible}
+.arc path{fill:none;vector-effect:non-scaling-stroke}.arc .ground{fill:var(--bg)}
 
-/* The quiz: every line that drops to the database is one real query. */
-.game{background:var(--black);padding:clamp(20px,2.6vw,34px)}
-.game header{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.game header span{color:#b9aed2;font-size:15px;white-space:nowrap}
-.game h2{font-size:clamp(22px,2.1vw,27px);line-height:1.2;font-variation-settings:"opsz" 13}#ask{margin-top:6px;color:#c9c0dc;font-size:16px}
-#picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
-.pick{display:flex;flex-direction:column;width:100%;text-align:left;background:none;color:var(--white);border:1px solid #574c6e;border-radius:0;padding:14px 14px 10px;font:inherit;cursor:pointer}
-.pick:enabled:hover{border-color:var(--lilac)}.pick:disabled{cursor:default}
-.pick code{display:block;white-space:pre-wrap;font:13px/1.6 var(--mono);min-height:63px}
-.wires{display:flex;justify-content:space-between;height:74px;margin-top:auto;border-bottom:1px solid #574c6e}
-.wires i{width:1px;height:100%;background:var(--white);transform-origin:top;animation:drop .5s cubic-bezier(.3,.7,.2,1) both;animation-delay:calc(var(--n)*28ms)}
-.wires i.all{width:100%}.wires.few{justify-content:space-evenly}
-.ok .wires i{background:var(--lilac);width:3px}
-.cost{display:block;min-height:26px;margin-top:8px;font-size:15px}.ok .cost{color:var(--lilac)}
-.pick.mine{border-color:var(--white)}.pick.ok{border-color:var(--lilac)}
+/* The quiz: every beam that drops to the database is one real query. */
+.game{position:relative;max-width:900px;margin:calc(clamp(150px,19vw,290px)*-.42) auto 0;text-align:left;background:linear-gradient(#141022,#0b0814);border:1px solid #352d4f;border-radius:24px;padding:clamp(20px,2.8vw,34px)}
+.game header{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.game header span{color:var(--soft);font-size:15px;white-space:nowrap}
+.game h2{font-size:clamp(21px,2.1vw,26px);line-height:1.2;letter-spacing:-.025em}#ask{margin-top:6px;color:var(--soft);font-size:16px}
+#picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.pick{display:flex;flex-direction:column;width:100%;text-align:left;background:#07050d;color:#fff;border:1px solid #352d4f;border-radius:14px;padding:16px 18px 12px;font:inherit;cursor:pointer}
+.pick:enabled:hover{border-color:var(--lav)}.pick:disabled{cursor:default}
+.pick code{display:block;white-space:pre-wrap;font:13.5px/1.6 var(--mono);min-height:65px}
+.wires{display:flex;justify-content:space-between;height:74px;margin-top:auto;border-bottom:1px solid #4a4069}
+.wires i{width:2px;height:100%;background:linear-gradient(transparent,#fff);transform-origin:top;animation:drop .5s cubic-bezier(.3,.7,.2,1) both;animation-delay:calc(var(--n)*28ms)}
+.wires i.all{width:100%;background:linear-gradient(transparent,#8d7bff 70%,#fff)}.wires.few{justify-content:space-evenly}
+.no .wires i:not(.all){box-shadow:0 0 10px 1px #7059ffaa}.ok .wires i{background:linear-gradient(transparent,var(--good));width:3px;box-shadow:0 0 12px 1px #6fe0ab66}
+.cost{display:block;min-height:26px;margin-top:8px;font-size:15px}.ok .cost{color:var(--good)}
+.pick.mine{border-color:#8b7fb5}.pick.ok{border-color:var(--good)}
 @keyframes drop{from{transform:scaleY(0)}}
-.foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;margin-top:18px;min-height:52px}.foot p{font-size:16px;line-height:1.45}#next[hidden]{display:none}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;margin-top:16px;min-height:52px}.foot p{font-size:16px;line-height:1.45}#next[hidden]{display:none}
 
-.proj{padding-top:36px;border-top:1px solid var(--black);margin-top:clamp(72px,8vw,112px)}.proj:first-of-type{margin-top:clamp(40px,5vw,64px)}
-.lead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(24px,3.4vw,48px);align-items:start}
-.lead h3{grid-column:span 2;font-size:clamp(33px,4.7vw,62px);line-height:1.05;letter-spacing:-.025em;font-variation-settings:"opsz" 24}.lead p+p{margin-top:2px}.lead .links{margin-top:8px}
-.qar{margin-top:clamp(32px,3.6vw,48px)}.qar dt{font-weight:600;color:var(--accent)}.qar dd{margin-top:6px}
-.fig{margin-top:clamp(40px,4.4vw,60px)}
-.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:s}
-.flow li{counter-increment:s;border-top:1px solid var(--accent);padding:18px 20px 0 0;line-height:1.4;position:relative}
-.flow li::before{content:counter(s);display:block;font:400 46px/1 var(--serif);font-variation-settings:"opsz" 20;color:var(--accent);margin-bottom:12px}
-.flow li::after{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;background:var(--accent)}
+.proj{margin-top:20px;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,52px)}.proj:first-of-type{margin-top:clamp(32px,4vw,52px);background:radial-gradient(80% 90% at 85% 0,#221560 0,#110b2a 45%,var(--panel) 100%);border-color:#3a3069}
+.proj:last-of-type{background:none;border:0;border-radius:0;padding-inline:0;padding-bottom:0}
+.lead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(24px,3.2vw,44px);align-items:start}
+.lead h3{grid-column:span 2;font-size:clamp(29px,3.9vw,50px);line-height:1.05;letter-spacing:-.04em}.lead p+p{margin-top:2px}.lead .links{margin-top:6px}
+.qar{margin-top:clamp(28px,3.2vw,42px)}.qar dt{font-weight:500;color:var(--lav)}.qar dd{margin-top:6px;color:#dcd8e8}
+.fig{margin-top:clamp(34px,4vw,52px)}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.flow li{border-top:1px solid #8d7bff;padding:20px 18px 0 0;line-height:1.4;position:relative;font-weight:500}
+.flow li::after{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:9px;background:#fff;box-shadow:0 0 14px 4px #8d7bff}
 .cap{color:var(--soft);margin-bottom:18px}
-.bars{display:grid;gap:14px}.bars div{display:grid;grid-template-columns:210px minmax(0,1fr) 56px;gap:20px;align-items:center}
-.bars i{display:block;height:12px;background:var(--black)}.bars .best i{background:var(--accent)}.bars .best{font-weight:600;color:var(--accent)}.bars b{text-align:right;font-weight:600}
-.facts dt{font:400 clamp(54px,7.4vw,96px)/1 var(--serif);font-variation-settings:"opsz" 34;letter-spacing:-.03em;color:var(--accent)}.facts dd{margin-top:8px}
+.bars{display:grid;gap:14px}.bars div{display:grid;grid-template-columns:200px minmax(0,1fr) 52px;gap:20px;align-items:center}
+.bars i{display:block;height:10px;border-radius:9px;background:#3b3454}.bars .best i{background:linear-gradient(90deg,#6a52ff,#e9e4ff);box-shadow:0 0 20px #7059ff99}.bars .best{font-weight:600}.bars b{text-align:right;font-weight:600}
+.facts dt{font-size:clamp(46px,6.2vw,80px);font-weight:600;line-height:1;letter-spacing:-.05em;color:#fff}.facts dd{margin-top:8px;color:var(--soft)}
 
-.rows li{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:8px 40px;padding-block:32px;border-top:1px solid #4a4458}.rows li:first-child{border-top:0;padding-top:6px}.rows li:last-child{padding-bottom:0}
-.rows p{grid-column:1;color:#d5cfe0}.rows .when{grid-area:1/2/3/3;color:var(--lilac);padding-top:5px}
-.skills p{margin-top:8px;color:var(--soft)}.skills a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--accent)}
-.certs{margin-top:clamp(56px,7vw,96px);padding-top:clamp(56px,7vw,96px);border-top:1px solid var(--black)}
-.mail{max-width:none;font:400 clamp(27px,6.4vw,84px)/1.1 var(--serif);font-variation-settings:"opsz" 26;letter-spacing:-.03em;margin-top:clamp(28px,4vw,52px);overflow-wrap:anywhere}.mail a{text-underline-offset:.14em}
-#contact p{color:#ddd3f3}#contact .mail{color:var(--white)}#contact h2+p{margin-top:24px;font-size:18px}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:8px 40px;padding-block:30px;border-top:1px solid var(--line)}.rows li:first-child{border-top:0;padding-top:6px}.rows li:last-child{padding-bottom:0}
+.rows p{grid-column:1;color:var(--soft)}.rows .when{grid-area:1/2/3/3;color:var(--lav);padding-top:2px}
+.skills p{margin-top:8px;color:var(--soft)}.skills a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;color:var(--lav)}
+#skills{padding-top:0}#skills .in>div{border-top:1px solid var(--line);padding-top:clamp(48px,6vw,84px)}.certs{margin-top:clamp(48px,6vw,84px)}
+#contact{text-align:center;padding-bottom:0;overflow:clip;background:radial-gradient(60% 420px at 50% calc(100% - 90px),#24166c 0,#120b34 45%,transparent 100%)}
+#contact p{margin-inline:auto}#contact h2+p{margin-top:22px;color:var(--soft);font-size:18px}#contact .act{justify-content:center}
+.mail{max-width:none;font-size:clamp(25px,5.4vw,70px);font-weight:600;line-height:1.1;letter-spacing:-.045em;margin-top:clamp(28px,3.6vw,48px);overflow-wrap:anywhere}.mail a{text-decoration:none}.mail a:hover{color:var(--lav)}
+#contact .arc{margin-top:clamp(24px,4vw,56px)}
 
-@media(max-width:1000px){.open{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.split,.lead{grid-template-columns:minmax(0,1fr)}.lead h3{grid-column:auto}.rows li{grid-template-columns:minmax(0,1fr)}.rows .when{grid-area:auto;padding:0}}
 @media(max-width:720px){.three,.two{grid-template-columns:minmax(0,1fr)}
-.flow{grid-template-columns:minmax(0,1fr)}.flow li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;padding:14px 0}.flow li::before{font-size:34px;margin:0}
-.bars div{grid-template-columns:minmax(0,1fr) 56px;gap:6px 12px}.bars i{grid-row:2;grid-column:1/-1}
+.flow{grid-template-columns:minmax(0,1fr)}.flow li{border-top:0;border-left:1px solid #8d7bff;padding:0 0 22px 24px}.flow li:last-child{padding-bottom:0}.flow li::after{top:7px;left:-5px}
+.bars div{grid-template-columns:minmax(0,1fr) 52px;gap:6px 12px}.bars i{grid-row:2;grid-column:1/-1}
 .facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
-@media(max-width:620px){.game header{flex-wrap:wrap;gap:2px 16px}#picks{grid-template-columns:minmax(0,1fr)}.pick code{min-height:0;margin-bottom:12px}.wires{height:44px}.foot{grid-template-columns:minmax(0,1fr)}.bar .links{gap:0 20px}.act{gap:8px}.btn{padding-inline:15px;font-size:15.5px}}
+@media(max-width:620px){.game header{flex-wrap:wrap;gap:2px 16px}#picks{grid-template-columns:minmax(0,1fr)}.pick code{min-height:0;margin-bottom:12px;font-size:13px}.wires{height:44px}.foot{grid-template-columns:minmax(0,1fr)}.bar .links{gap:0 20px}.act{gap:8px}.btn{padding-inline:17px;font-size:15.5px}}
+@media(max-width:380px){.btn{padding-inline:13px;font-size:15px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="violet"><div class="in">
+<div class="top"><div class="in">
   <div class="bar"><b>Sivani U</b><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
   <section class="hero">
     <h1>I build backend systems and study how AI-written code behaves inside them.</h1>
@@ -102,6 +105,7 @@ p{max-width:62ch}a{color:inherit;text-underline-offset:5px;text-decoration-thick
       <p>Hello, I’m Sivani. Thank you for stopping by. By day I write Ruby on Rails services for financial transactions at Volopay, and outside work I run experiments on language models, databases and time-series data. I have an M.Sc. in Data Science.</p>
       <div class="act"><a class="btn" href="#work">See my work</a><a class="btn line" href="https://github.com/Sivaniulax">GitHub</a><a class="btn line" href="https://www.linkedin.com/in/sivani-u-09apr2003/">LinkedIn</a></div>
     </div>
+    <svg class="arc" viewBox="0 0 1440 290" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="1440" y1="0" y2="0"><stop offset="0" stop-color="#7059ff" stop-opacity="0"/><stop offset=".22" stop-color="#8d7bff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff"/><stop offset=".78" stop-color="#8d7bff" stop-opacity=".75"/><stop offset="1" stop-color="#7059ff" stop-opacity="0"/></linearGradient><linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" x2="1440" y1="0" y2="0"><stop offset=".02" stop-color="#5a3dff" stop-opacity="0"/><stop offset=".3" stop-color="#6a50ff" stop-opacity=".8"/><stop offset=".5" stop-color="#9a86ff"/><stop offset=".7" stop-color="#6a50ff" stop-opacity=".8"/><stop offset=".98" stop-color="#5a3dff" stop-opacity="0"/></linearGradient><filter id="b1" filterUnits="userSpaceOnUse" x="-200" y="-260" width="1840" height="800"><feGaussianBlur stdDeviation="34"/></filter><filter id="b2" filterUnits="userSpaceOnUse" x="-200" y="-260" width="1840" height="800"><feGaussianBlur stdDeviation="7"/></filter></defs><path d="M-60 236Q720 -96 1500 236" stroke="url(#v)" stroke-width="64" opacity=".95" filter="url(#b1)"/><path class="ground" d="M-60 236Q720 -96 1500 236V560H-60Z"/><path d="M-60 236Q720 -96 1500 236" stroke="url(#v)" stroke-width="16" filter="url(#b2)"/><path d="M-60 222Q718 -105 1500 247" stroke="url(#g)" stroke-width="1" opacity="0.6"/><path d="M-60 261Q685 -105 1500 214" stroke="url(#g)" stroke-width="1" opacity="0.6"/><path d="M-60 253Q720 -115 1500 233" stroke="url(#g)" stroke-width="1" opacity="0.45"/><path d="M-60 223Q645 -111 1500 261" stroke="url(#g)" stroke-width="1" opacity="0.9"/><path d="M-60 253Q793 -108 1500 256" stroke="url(#g)" stroke-width="1" opacity="0.75"/><path d="M-60 260Q689 -85 1500 254" stroke="url(#g)" stroke-width="1.5" opacity="0.9"/><path d="M-60 248Q756 -89 1500 246" stroke="url(#g)" stroke-width="1" opacity="0.45"/><path d="M-60 228Q704 -88 1500 241" stroke="url(#g)" stroke-width="1.5" opacity="0.6"/><path d="M-60 234Q797 -82 1500 217" stroke="url(#g)" stroke-width="1" opacity="0.6"/><path d="M-60 217Q837 -94 1500 222" stroke="url(#g)" stroke-width="1" opacity="0.9"/><path d="M-60 222Q713 -91 1500 262" stroke="url(#g)" stroke-width="1" opacity="0.9"/><path d="M-60 241Q690 -80 1500 221" stroke="url(#g)" stroke-width="1" opacity="0.75"/><path d="M-60 236Q720 -96 1500 236" stroke="url(#g)" stroke-width="3"/></svg>
     <div class="game" aria-labelledby="gt">
       <header><h2 id="gt">Both are correct. Which would you choose?</h2><span id="round">1 of 3</span></header>
       <p id="ask"></p>
@@ -165,7 +169,7 @@ p{max-width:62ch}a{color:inherit;text-underline-offset:5px;text-decoration-thick
   </article>
 </div></section>
 
-<section class="sec black" id="experience"><div class="in split">
+<section class="sec" id="experience"><div class="in split">
   <h2>Experience and education</h2>
   <ul class="rows">
     <li><h3>Backend developer, Volopay</h3><p class="when">February 2025 to now, Bengaluru</p><p>I maintain Rails and PostgreSQL services and APIs for financial transactions, and speed up slow ActiveRecord queries. That work gave me the idea for NPlusOneBench.</p></li>
@@ -179,7 +183,7 @@ p{max-width:62ch}a{color:inherit;text-underline-offset:5px;text-decoration-thick
   <div class="split"><h2>Skills</h2><div class="three">
     <div><h4>Backend and data</h4><p>Ruby on Rails, PostgreSQL, Flask, Docker, AWS, Linux, Git</p></div>
     <div><h4>Machine learning</h4><p>PyTorch, TensorFlow and Keras, scikit-learn, Hugging Face Transformers, LangChain, OpenCV</p></div>
-    <div><h4>Languages</h4><p>Python, Ruby, SQL, Java, R</p></div>
+    <div><h4>Languages</h4><p>Python, Ruby, SQL, Java,&nbsp;R</p></div>
   </div></div>
   <div class="split certs"><h2>Certifications</h2><div class="three">
     <!-- To add a certificate, copy one <div> block and change the name, issuer and link. -->
@@ -189,12 +193,14 @@ p{max-width:62ch}a{color:inherit;text-underline-offset:5px;text-decoration-thick
   </div></div>
 </div></section>
 
-<section class="violet sec" id="contact"><div class="in">
+<section class="sec" id="contact"><div class="in">
   <h2>Get in touch</h2>
     <p>I’m most curious about language models for data systems, deep learning and time-series forecasting. If you’re working on something similar, I’d be glad to hear from you. Thank you for taking the time to read this.</p>
     <p class="mail"><a href="mailto:sivaniulax09@gmail.com">sivaniulax09@gmail.com</a></p>
     <div class="act"><button class="btn" id="copy" type="button">Copy email</button><a class="btn line" href="https://github.com/Sivaniulax">GitHub</a><a class="btn line" href="https://www.linkedin.com/in/sivani-u-09apr2003/">LinkedIn</a></div>
-</div></section>
+</div>
+<svg class="arc" viewBox="0 0 1440 290" preserveAspectRatio="none" aria-hidden="true"><path d="M-60 236Q720 -96 1500 236" stroke="url(#v)" stroke-width="64" opacity=".95" filter="url(#b1)"/><path class="ground" d="M-60 236Q720 -96 1500 236V560H-60Z"/><path d="M-60 236Q720 -96 1500 236" stroke="url(#v)" stroke-width="16" filter="url(#b2)"/><path d="M-60 222Q718 -105 1500 247" stroke="url(#g)" stroke-width="1" opacity="0.6"/><path d="M-60 261Q685 -105 1500 214" stroke="url(#g)" stroke-width="1" opacity="0.6"/><path d="M-60 253Q720 -115 1500 233" stroke="url(#g)" stroke-width="1" opacity="0.45"/><path d="M-60 223Q645 -111 1500 261" stroke="url(#g)" stroke-width="1" opacity="0.9"/><path d="M-60 253Q793 -108 1500 256" stroke="url(#g)" stroke-width="1" opacity="0.75"/><path d="M-60 260Q689 -85 1500 254" stroke="url(#g)" stroke-width="1.5" opacity="0.9"/><path d="M-60 248Q756 -89 1500 246" stroke="url(#g)" stroke-width="1" opacity="0.45"/><path d="M-60 228Q704 -88 1500 241" stroke="url(#g)" stroke-width="1.5" opacity="0.6"/><path d="M-60 234Q797 -82 1500 217" stroke="url(#g)" stroke-width="1" opacity="0.6"/><path d="M-60 217Q837 -94 1500 222" stroke="url(#g)" stroke-width="1" opacity="0.9"/><path d="M-60 222Q713 -91 1500 262" stroke="url(#g)" stroke-width="1" opacity="0.9"/><path d="M-60 241Q690 -80 1500 221" stroke="url(#g)" stroke-width="1" opacity="0.75"/><path d="M-60 236Q720 -96 1500 236" stroke="url(#g)" stroke-width="3"/></svg>
+</section>
 </main>
 <script>
 {

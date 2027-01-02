@@ -103,14 +103,14 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:4px;text-decoration-thick
 <section class="sec tint" id="work"><div class="in">
   <h2>Selected work</h2>
   <article class="grid proj">
-    <aside><h3>NPlusOneBench</h3><p class="soft">Python, Ruby, PostgreSQL, Docker</p><p class="soft">2026, model runs in progress</p><nav class="links" aria-label="NPlusOneBench"><a href="https://sivaniulax.github.io/NPlusOneBench/">Site</a><a href="https://github.com/Sivaniulax/NPlusOneBench">Code</a></nav></aside>
+    <aside><h3>NPlusOneBench</h3><p class="soft">LLMs (Ollama), Python, Ruby, PostgreSQL, Docker</p><p class="soft">2026, model runs in progress</p><nav class="links" aria-label="NPlusOneBench"><a href="https://sivaniulax.github.io/NPlusOneBench/">Site</a><a href="https://github.com/Sivaniulax/NPlusOneBench">Code</a></nav></aside>
     <div>
       <dl class="qar">
-        <div><dt>Question</dt><dd>When a language model writes Rails code instead of SQL, is it still correct, and is it safe in production?</dd></div>
-        <div><dt>Approach</dt><dd>498 questions over 11 databases and 3.9 million rows. Each is answered in both SQL and Rails, then run and profiled.</dd></div>
-        <div><dt>Where it stands</dt><dd>The dataset, scoring and site are built and open source. Model results come next.</dd></div>
+        <div><dt>Question</dt><dd>When a large language model (LLM) writes Rails code instead of SQL, is it still correct, and is it safe in production?</dd></div>
+        <div><dt>Approach</dt><dd>498 questions over 11 databases and 3.9 million rows. Each LLM answers every question in both SQL and Rails, then its code is run and profiled.</dd></div>
+        <div><dt>Where it stands</dt><dd>The dataset, scoring and site are built and open source. It is set up to run Qwen2.5-Coder (1.5B and 3B) locally, and the results come next.</dd></div>
       </dl>
-      <ol class="fig flow" aria-label="How the benchmark works"><li>Ask one question</li><li>Get SQL and Rails answers</li><li>Run both on PostgreSQL</li><li>Score accuracy and query cost</li><li>Retry once with feedback</li></ol>
+      <ol class="fig flow" aria-label="How the benchmark works"><li>Ask an LLM one question</li><li>Get its SQL and Rails answers</li><li>Run both on PostgreSQL</li><li>Score accuracy and query cost</li><li>Let the LLM retry once with feedback</li></ol>
     </div>
   </article>
   <article class="grid proj">
